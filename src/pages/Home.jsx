@@ -1,7 +1,6 @@
 import React from 'react'
-import LinkedInIcon from '@material-ui/icons/LinkedIn'
-import EmailIcon from '@material-ui/icons/Email'
-import GitHubIcon from '@material-ui/icons/GitHub'
+import { FaGithub, FaLinkedin } from 'react-icons/fa'
+import { MdEmail } from 'react-icons/md'
 import '../styles/Home.css'
 import Aidan from '../media/aidanPFP.jpg'
 import { Link } from 'react-router-dom'
@@ -49,10 +48,10 @@ function Home() {
               rel="noopener noreferrer"
               aria-label="LinkedIn"
             >
-              <LinkedInIcon />
+              <FaLinkedin />
             </a>
             <a href="mailto:mathea40@mcmaster.ca" aria-label="Email">
-              <EmailIcon />
+              <MdEmail />
             </a>
             <a
               href="https://github.com/aidanmathew"
@@ -60,7 +59,7 @@ function Home() {
               rel="noopener noreferrer"
               aria-label="GitHub"
             >
-              <GitHubIcon />
+              <FaGithub />
             </a>
           </div>
         </div>
