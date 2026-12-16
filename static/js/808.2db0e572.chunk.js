@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkaidan_react_website=self.webpackChunkaidan_react_website||[]).push([[808],{808:function(e,a,s){e.exports=s.p+"static/media/sql-wasm-browser.ad98fd9833720e35f316.wasm"}}]);
