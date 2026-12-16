@@ -3,6 +3,7 @@ import PropTypes from 'prop-types'
 import {
   FaBrain,
   FaChartLine,
+  FaChessKnight,
   FaCube,
   FaGlobe,
   FaHandsHelping,
@@ -14,6 +15,7 @@ import {
 const ICONS = {
   brain: FaBrain,
   chart: FaChartLine,
+  chess: FaChessKnight,
   cube: FaCube,
   globe: FaGlobe,
   heartbeat: FaHeartbeat,

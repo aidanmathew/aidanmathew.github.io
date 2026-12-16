@@ -1,5 +1,23 @@
 export const ProjectList = [
   {
+    slug: 'chess-lakehouse',
+    name: 'Chess Lakehouse',
+    summary:
+      'A medallion lakehouse for the Lichess open database, with results you can query on this site.',
+    icon: 'chess',
+    skills:
+      'PySpark, Databricks, Unity Catalog, Delta Lake, Python, SQL, pytest, GitHub Actions',
+    link: 'https://github.com/aidanmathew/chess-lakehouse',
+    category: 'Data Engineering',
+    problem:
+      'Lichess publishes every rated game as a monthly file of up to 90 million games. Answer questions about openings, time controls and rating upsets across 14 years of play.',
+    architecture:
+      'Streams each monthly zstd dump into gzip chunks, loads them into bronze, parses and validates them into silver with a quarantine table, and builds three gold aggregate tables. The same PySpark code writes Parquet locally and Delta tables in Unity Catalog on Databricks, where a Free Edition run matched the local results exactly.',
+    impact:
+      'Processes 2.9 million games from 15 months in about 9 minutes on 4 cores. Data-quality checks caught a silent change in how Lichess formats game links that had collapsed 200,000 games into one. The gold tables power the SQL box on this site.',
+  },
+
+  {
     slug: 'pacemaker',
     name: 'Pacemaker',
     summary: 'Real-time pacemaker control software.',

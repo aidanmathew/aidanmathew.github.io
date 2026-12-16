@@ -7,7 +7,7 @@ Built with Create React App, React 18, and React Router v6. The site is a client
 ## Features
 
 - **Home:** data-engineering headline, portrait, and a typing effect for pipeline and warehouse themes. Visitors who prefer reduced motion see static text.
-- **SQL-style intro:** displays a sample query and returns the configured profile rows. It starts automatically after 10 seconds, or runs immediately when the visitor selects **Run query**. An early click cancels the pending auto-run.
+- **SQL playground:** visitors run real SQL in the browser against the gold tables from [chess-lakehouse](https://github.com/aidanmathew/chess-lakehouse) (aggregates of 2.9 million Lichess games), plus an `engineers` table for the intro query. Example buttons load ready-made queries; Ctrl or Cmd + Enter runs the editor. The SQLite engine ([sql.js](https://sql.js.org)) and data load only on the first query. The intro query runs automatically after 10 seconds unless the visitor has already interacted.
 - **Pipeline diagram:** interactive Source, Ingest, Transform, Warehouse, and Serve stages. Selecting or hovering over a stage reveals its associated tools.
 - **Skills:** skills grouped by pipeline stage and filterable by category.
 - **Projects:** expandable cards with problem, architecture, stack, and impact details, plus individual project pages.
@@ -56,7 +56,8 @@ src/
 		Navbar.jsx              Main navigation and resume link
 		Footer.jsx              Social links and footer
 		TypedLine.jsx           Reduced-motion-aware typewriter text
-		SqlTerminal.jsx         Sample query interaction
+		SqlTerminal.jsx         SQL playground on the home page
+		sqlExamples.js          Example queries for the SQL playground
 		PipelineDiagram.jsx     Interactive pipeline stages
 		SkillsMatrix.jsx        Filterable skills by stage
 		ProjectCard.jsx         Expandable project summary
@@ -67,6 +68,8 @@ src/
 		ProjectList.js          Project content
 	hooks/
 		useTypewriter.js        Typewriter and reduced-motion hooks
+	lib/
+		sqlEngine.js            Loads sql.js and the data, runs queries
 	pages/
 		Home.jsx
 		Projects.jsx
@@ -84,7 +87,7 @@ Most portfolio content is kept separate from the presentation components:
 - **Projects:** edit `src/dataHelpers/ProjectList.js`. Project detail routes use each project's array index, so changing the order changes its URL id.
 - **Experience:** edit `src/dataHelpers/Experiences.js`. Entries are displayed newest first. Education entries and the oldest timeline profile are in `src/pages/Experience.jsx` and `src/components/OriginCard.jsx`.
 - **Typing phrases:** edit `PHRASES` in `src/components/TypedLine.jsx`.
-- **SQL intro:** edit `QUERY`, `ROWS`, or `AUTO_RUN_MS` in `src/components/SqlTerminal.jsx`.
+- **SQL playground:** edit the example queries in `src/components/sqlExamples.js`, and the `engineers` table in `src/lib/sqlEngine.js`. To refresh the chess data, run `python -m chess_lakehouse.site_export` in chess-lakehouse and copy `site_extract/gold_tables.json` to `public/data/chess-lakehouse.json`.
 - **Resume:** replace `src/media/AidanCurrentResume.pdf` while keeping the imported filename or update the Navbar import.
 
 Replace any remaining bracketed placeholders in the content before publishing. Use verified details; do not add unconfirmed employers, dates, or metrics.
