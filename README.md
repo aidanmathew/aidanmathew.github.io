@@ -113,7 +113,7 @@ The app uses `BrowserRouter`. The generated `404.html` lets GitHub Pages serve t
 
 ## Technology
 
-React 18, React Router, Create React App (`react-scripts`), Material UI icons, `react-icons`, and `react-vertical-timeline-component`. The typewriter is implemented with a small local hook rather than a typing-animation dependency.
+React 18, React Router, Create React App (`react-scripts`), `react-icons`, and `react-vertical-timeline-component`. The typewriter is implemented with a small local hook rather than a typing-animation dependency.
 
 ## License
 

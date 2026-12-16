@@ -4,8 +4,8 @@ import MGT from '../media/MGT.jpg'
 import GEOTAB from '../media/geotab.jpg'
 import CIBC from '../media/CIBC.jpg'
 import MANULIFE from '../media/manulife.jpg'
-import Work from '@material-ui/icons/Work'
-import Apple from '@material-ui/icons/Apple'
+import { MdWork } from 'react-icons/md'
+import { FaApple } from 'react-icons/fa'
 import { GrReactjs } from 'react-icons/gr'
 
 export const ExperiencesList = [
@@ -19,7 +19,7 @@ export const ExperiencesList = [
     link: 'https://www.manulifebank.ca/personal-banking.html',
     application: 'Manulife Bank Data Team',
     img: MANULIFE,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -32,7 +32,7 @@ export const ExperiencesList = [
     link: 'https://www.manulife.com/ca/en/about-us/who-we-are/our-story',
     application: 'Observability and Resiliency',
     img: MANULIFE,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -44,7 +44,7 @@ export const ExperiencesList = [
     link: 'https://www.manulife.ca/business/group-retirement.html',
     application: 'Group Retirement Solutions',
     img: MANULIFE,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -58,7 +58,7 @@ export const ExperiencesList = [
     link: 'https://www.eng.mcmaster.ca/programs/undergraduate-programs-degrees/experiential-learning/1p13/',
     application: 'Faculty of Engineering',
     img: MGT,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -72,7 +72,7 @@ export const ExperiencesList = [
     link: 'https://www.eng.mcmaster.ca/programs/undergraduate-programs-degrees/experiential-learning/1p13/',
     application: 'Faculty of Engineering',
     img: MGT,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -84,7 +84,7 @@ export const ExperiencesList = [
     link: 'https://www.cibc.com/en/commercial.html',
     application: 'CIBC Commercial Banking',
     img: CIBC,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -97,7 +97,7 @@ export const ExperiencesList = [
     link: 'https://www.eng.mcmaster.ca/integrated-cornerstone-design-projects-engineering-1p13',
     application: 'Integrated Cornerstone Design Projects in Engineering',
     img: MGT,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -109,7 +109,7 @@ export const ExperiencesList = [
     link: 'https://www.eng.mcmaster.ca/engineering-management-program#Curriculum:~:text=ENGNMGT%202AA3%20%2D%20Communication%20Skills',
     application: 'Communication Skills',
     img: MGT,
-    icon: <Work />,
+    icon: <MdWork />,
   },
 
   {
@@ -122,7 +122,7 @@ export const ExperiencesList = [
     link: 'https://pointclickcare.com/industry-solutions/home-health-care/',
     application: 'Care at Home Clinical App',
     img: PCC,
-    icon: <Apple />,
+    icon: <FaApple />,
   },
 
   {

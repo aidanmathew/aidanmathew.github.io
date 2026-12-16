@@ -4,8 +4,7 @@ import {
   VerticalTimelineElement,
 } from 'react-vertical-timeline-component'
 import 'react-vertical-timeline-component/style.min.css'
-import SchoolIcon from '@material-ui/icons/School'
-import SportsBasketballIcon from '@material-ui/icons/SportsBasketball'
+import { MdSchool, MdSportsBasketball } from 'react-icons/md'
 import OriginCard from '../components/OriginCard'
 import { ExperiencesList } from '../dataHelpers/Experiences'
 import STA from '../media/STA.jpg'
@@ -28,7 +27,7 @@ function Experience() {
               background: 'var(--surface-2)',
               color: 'var(--accent)',
             }}
-            icon={<SchoolIcon />}
+            icon={<MdSchool />}
           >
             <img
               style={{
@@ -135,7 +134,7 @@ function Experience() {
               background: 'var(--surface-2)',
               color: 'var(--accent)',
             }}
-            icon={<SchoolIcon />}
+            icon={<MdSchool />}
           >
             <img
               style={{
@@ -188,7 +187,7 @@ function Experience() {
               background: 'var(--surface-2)',
               color: 'var(--accent)',
             }}
-            icon={<SchoolIcon />}
+            icon={<MdSchool />}
           >
             <img
               style={{
@@ -236,7 +235,7 @@ function Experience() {
               background: 'var(--surface-2)',
               color: 'var(--accent)',
             }}
-            icon={<SportsBasketballIcon />}
+            icon={<MdSportsBasketball />}
           >
             <OriginCard />
           </VerticalTimelineElement>

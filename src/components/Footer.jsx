@@ -1,9 +1,6 @@
 import React from 'react'
-import { Link } from '@material-ui/core'
-import LinkedInIcon from '@material-ui/icons/LinkedIn'
-import GithubIcon from '@material-ui/icons/GitHub'
-import InstagramIcon from '@material-ui/icons/Instagram'
-import EmailIcon from '@material-ui/icons/Email'
+import { FaGithub, FaInstagram, FaLinkedin } from 'react-icons/fa'
+import { MdEmail } from 'react-icons/md'
 import '../styles/Footer.css'
 
 function Footer() {
@@ -14,35 +11,35 @@ function Footer() {
         design projects.
       </p>
       <div className="socialMedia">
-        <Link
+        <a
           href="https://www.linkedin.com/in/Aidan-Mathew/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
         >
-          <LinkedInIcon />
-        </Link>
+          <FaLinkedin />
+        </a>
 
-        <Link
+        <a
           href="https://github.com/aidanmathew"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
         >
-          <GithubIcon />
-        </Link>
-        <Link
+          <FaGithub />
+        </a>
+        <a
           href="https://www.instagram.com/aidan.math3w/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram"
         >
-          <InstagramIcon />
-        </Link>
+          <FaInstagram />
+        </a>
 
-        <Link href="mailto:mathea40@mcmaster.ca" aria-label="Email">
-          <EmailIcon />
-        </Link>
+        <a href="mailto:mathea40@mcmaster.ca" aria-label="Email">
+          <MdEmail />
+        </a>
       </div>
       <p> &copy; {new Date().getFullYear()} Aidan Mathew.</p>
     </div>

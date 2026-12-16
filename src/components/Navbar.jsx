@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import '../styles/Navbar.css'
-import ReorderIcon from '@material-ui/icons/Reorder'
+import { MdReorder } from 'react-icons/md'
 
 function Navbar() {
   const [expandNavbar, setExpandNavbar] = useState(false)
@@ -30,7 +30,7 @@ function Navbar() {
             setExpandNavbar((prev) => !prev)
           }}
         >
-          <ReorderIcon />
+          <MdReorder />
         </button>
       </div>
 
