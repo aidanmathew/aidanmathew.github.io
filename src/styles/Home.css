@@ -525,6 +525,15 @@
   list-style: none;
 }
 
+.skills-stage-wide {
+  grid-column: 1 / -1;
+}
+
+.skills-stage-wide ul {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
 .skills-empty {
   margin: 0;
   color: var(--muted);

@@ -53,7 +53,7 @@ function Home() {
             >
               <FaLinkedin />
             </a>
-            <a href="mailto:mathea40@mcmaster.ca" aria-label="Email">
+            <a href="mailto:aidanmathew20@gmail.com" aria-label="Email">
               <MdEmail />
             </a>
             <a
@@ -69,22 +69,8 @@ function Home() {
         <SqlTerminal />
       </section>
 
-      <section className="home-section" aria-labelledby="pipeline-title">
-        <p className="section-marker">01 / Pipeline</p>
-        <h2 id="pipeline-title">
-          How data moves, and what I use at each stage.
-        </h2>
-        <PipelineDiagram />
-      </section>
-
-      <section className="home-section" aria-labelledby="skills-title">
-        <p className="section-marker">02 / Skills</p>
-        <h2 id="skills-title">Skills and tools.</h2>
-        <SkillsMatrix />
-      </section>
-
       <section className="home-section" aria-labelledby="about-title">
-        <p className="section-marker">03 / About</p>
+        <p className="section-marker">01 / About</p>
         <h2 id="about-title">A little about me.</h2>
         <div className="about-copy">
           <p>
@@ -102,6 +88,20 @@ function Home() {
             with React and React Router and deployed with GitHub Pages.
           </p>
         </div>
+      </section>
+
+      <section className="home-section" aria-labelledby="pipeline-title">
+        <p className="section-marker">02 / Pipeline</p>
+        <h2 id="pipeline-title">
+          How data moves, and what I use at each stage.
+        </h2>
+        <PipelineDiagram />
+      </section>
+
+      <section className="home-section" aria-labelledby="skills-title">
+        <p className="section-marker">03 / Skills</p>
+        <h2 id="skills-title">Skills and tools.</h2>
+        <SkillsMatrix />
       </section>
     </main>
   )

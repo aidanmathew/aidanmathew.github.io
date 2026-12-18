@@ -37,7 +37,7 @@ function Footer() {
           <FaInstagram />
         </a>
 
-        <a href="mailto:mathea40@mcmaster.ca" aria-label="Email">
+        <a href="mailto:aidanmathew20@gmail.com" aria-label="Email">
           <MdEmail />
         </a>
       </div>

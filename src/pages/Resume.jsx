@@ -12,8 +12,7 @@ function Resume() {
         <header className="resume-header">
           <h1 id="resume-name">Aidan Mathew</h1>
           <address className="resume-contact">
-            <a href="tel:+16479893736">647-989-3736</a>
-            <a href="mailto:mathea40@mcmaster.ca">mathea40@mcmaster.ca</a>
+            <a href="mailto:aidanmathew20@gmail.com">aidanmathew20@gmail.com</a>
             <a
               href="https://www.linkedin.com/in/Aidan-Mathew"
               target="_blank"
@@ -108,12 +107,6 @@ function Resume() {
               <span>Toronto, ON</span>
             </p>
             <ul>
-              <li>
-                [TODO: add data pipeline / warehouse model accomplishments]
-              </li>
-              <li>
-                [TODO: add data pipeline / warehouse model accomplishments]
-              </li>
               <li>
                 <strong>Skills used:</strong> Azure, Azure Data Factory (ADF),
                 Azure Synapse Analytics, Databricks, Python, SQL, Git, Azure

@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { Link } from 'react-router-dom'
 import '../styles/Projects.css'
 import { ProjectList } from '../dataHelpers/ProjectList'
 import ProjectCard from '../components/ProjectCard'
@@ -27,6 +28,8 @@ function Projects() {
 
     return matchesCategory && searchableText.includes(normalizedSearch)
   })
+  const featuredProjects = visibleProjects.filter((project) => project.featured)
+  const otherProjects = visibleProjects.filter((project) => !project.featured)
 
   return (
     <main className="projects">
@@ -71,11 +74,27 @@ function Projects() {
           {visibleProjects.length === 1 ? 'project' : 'projects'}
         </p>
       </section>
-      <div className="projectList">
-        {visibleProjects.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
-        ))}
-      </div>
+      {featuredProjects.length > 0 && (
+        <div className="projectList">
+          {featuredProjects.map((project) => (
+            <ProjectCard key={project.slug} project={project} />
+          ))}
+        </div>
+      )}
+      {otherProjects.length > 0 && (
+        <section className="other-projects" aria-labelledby="other-projects">
+          <h2 id="other-projects">Other projects</h2>
+          <ul>
+            {otherProjects.map((project) => (
+              <li key={project.slug}>
+                <Link to={`/projects/${project.slug}`}>{project.name}</Link>
+                <span className="project-tag">{project.category}</span>
+                <p>{project.summary}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {visibleProjects.length === 0 && (
         <div className="project-empty" role="status">
           <h2>No projects found</h2>

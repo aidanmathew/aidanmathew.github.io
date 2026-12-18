@@ -10,7 +10,7 @@ function SkillsMatrix() {
   const [category, setCategory] = useState('All')
   const skillGroups = [
     ...PipelineStages,
-    ...['Programming', 'Tools', 'Looking to Learn'].map((label) => ({
+    ...['Also used', 'Looking to Learn'].map((label) => ({
       id: label.toLowerCase().replaceAll(' ', '-'),
       label,
       additional: true,
@@ -49,7 +49,11 @@ function SkillsMatrix() {
           return (
             <section
               key={stage.id}
-              className="skills-stage"
+              className={
+                stage.additional
+                  ? 'skills-stage skills-stage-wide'
+                  : 'skills-stage'
+              }
               aria-labelledby={`skills-${stage.id}`}
             >
               <h3 id={`skills-${stage.id}`}>{stage.label}</h3>
