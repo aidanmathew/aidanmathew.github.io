@@ -66,8 +66,10 @@ src/
 		Experiences.js          Work and education timeline data
 		Pipeline.js             Pipeline stages, tools, and skill categories
 		ProjectList.js          Project content
+		PageMeta.js             Page titles and descriptions
 	hooks/
 		useTypewriter.js        Typewriter and reduced-motion hooks
+		usePageMeta.js          Sets the tab title and description per page
 	lib/
 		sqlEngine.js            Loads sql.js and the data, runs queries
 	pages/
@@ -110,9 +112,9 @@ The `homepage` field in `package.json` is configured for `https://aidanmathew.gi
 npm run deploy
 ```
 
-This runs `npm run build`, creates `build/404.html` from the generated `index.html` for client-side routes, then uses `gh-pages` to publish the `build/` directory. This command deploys; do not run it for local development.
+This runs `npm run build`, then `scripts/create-pages-routes.js`, then uses `gh-pages` to publish the `build/` directory. This command deploys; do not run it for local development.
 
-The app uses `BrowserRouter`. The generated `404.html` lets GitHub Pages serve the React app when a visitor opens or refreshes a route such as `/resume` directly.
+The app uses `BrowserRouter`, but GitHub Pages only serves files. `scripts/create-pages-routes.js` writes a copy of `index.html` for every route (`build/projects/index.html`, `build/projects/<slug>/index.html`, and so on), each with the title and description from `src/dataHelpers/PageMeta.js` or the project's summary. Opening a route such as `/resume` directly then returns a real page with status 200, which search engines index and link previews read. It also writes `build/404.html` as the fallback for any other address. A new project in `ProjectList.js` gets its page automatically; a new top-level page needs an entry in `PAGES`.
 
 ## Technology
 

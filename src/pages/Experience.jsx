@@ -10,8 +10,12 @@ import { ExperiencesList } from '../dataHelpers/Experiences'
 import STA from '../media/STA.jpg'
 import MGT from '../media/MGT.jpg'
 import '../styles/Experience.css'
+import usePageMeta from '../hooks/usePageMeta'
+import { PAGES } from '../dataHelpers/PageMeta'
 
 function Experience() {
+  usePageMeta(PAGES['/experience'])
+
   return (
     <main className="experience-page">
       <header className="experience-heading">
