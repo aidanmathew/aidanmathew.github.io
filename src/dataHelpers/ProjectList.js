@@ -9,6 +9,7 @@ export const ProjectList = [
       'PySpark, Databricks, Unity Catalog, Delta Lake, Python, SQL, pytest, GitHub Actions',
     link: 'https://github.com/aidanmathew/chess-lakehouse',
     category: 'Data Engineering',
+    featured: true,
     problem:
       'Lichess publishes every rated game as a monthly file of up to 90 million games. Answer questions about openings, time controls and rating upsets across 14 years of play.',
     architecture:
@@ -20,13 +21,17 @@ export const ProjectList = [
   {
     slug: 'pacemaker',
     name: 'Pacemaker',
-    summary: 'Real-time pacemaker control software.',
+    summary:
+      'Real-time pacemaker software from a team of five. I built the Python app that programs it and shows the heart signals.',
     icon: 'heartbeat',
     skills: 'Simulink, Python, Git, pyserial, vsCode, real-time software',
     link: 'https://github.com/aidanmathew/SFWRENG-3K04',
     category: 'Embedded',
-    problem: 'Pacemaker control software with real-time behaviour.',
-    architecture: 'Simulink model with a Python serial interface (pyserial).',
+    featured: true,
+    problem:
+      'A doctor needs to choose how a pacemaker paces the heart, send those settings to the device safely, and see the heart signals it measures as they happen.',
+    architecture:
+      'The pacemaker logic runs as a Simulink model on the board. I wrote everything in Python: a Tkinter app with user logins where the doctor picks one of eight pacing modes (AOO, VOO, AAI, VVI and their rate-adaptive versions) and sets its parameters, which are packed into bytes and sent over USB serial with pyserial. The app reads the signals back from the board and plots them live with matplotlib.',
   },
 
   {
@@ -38,9 +43,13 @@ export const ProjectList = [
       'MSP432E401Y Microcontroller, I2C and UART communication, VL53L1X Time of Flight (ToF) Sensor, stepper motor, matplotlib, python',
     link: 'https://github.com/aidanmathew/LiDAR-3D-Mapper',
     category: 'Embedded',
-    problem: 'Capture distance readings and turn them into a 3D map.',
+    featured: true,
+    problem:
+      'Map a room or hallway in 3D with a low-cost kit: a microcontroller, a stepper motor and an infrared distance sensor, instead of a commercial lidar.',
     architecture:
-      'ToF sensor and stepper motor on a microcontroller, read over I2C and streamed over UART to Python for plotting.',
+      'A VL53L1X time-of-flight sensor mounted on a stepper motor takes 64 readings per full turn. An MSP432E401Y microcontroller reads the sensor over I2C, drives the motor, and streams the distances to a PC over UART at 115,200 bps. Python converts each reading to x, y and z with trigonometry and joins the slices into a 3D plot in matplotlib.',
+    impact:
+      'Moving the device 0.1 m between turns builds 10 slices, 640 points per map, with a 4 m range. I used it to reconstruct a hallway; the full write-up is in the project report in the repository.',
   },
 
   {

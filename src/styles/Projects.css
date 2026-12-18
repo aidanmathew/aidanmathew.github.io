@@ -276,3 +276,46 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.other-projects {
+  margin-top: 3rem;
+}
+
+.other-projects h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.other-projects ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.other-projects li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.75rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.other-projects a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.other-projects a:hover,
+.other-projects a:focus-visible {
+  color: var(--accent);
+}
+
+.other-projects p {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--muted);
+}
