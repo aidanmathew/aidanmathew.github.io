@@ -8,8 +8,11 @@ import TypedLine from '../components/TypedLine'
 import SqlTerminal from '../components/SqlTerminal'
 import PipelineDiagram from '../components/PipelineDiagram'
 import SkillsMatrix from '../components/SkillsMatrix'
+import usePageMeta from '../hooks/usePageMeta'
 
 function Home() {
+  usePageMeta()
+
   return (
     <main className="home">
       <section className="home-hero">

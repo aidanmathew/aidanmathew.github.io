@@ -3,12 +3,15 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { ProjectList } from '../dataHelpers/ProjectList'
 import ProjectIcon from '../components/ProjectIcon'
 import '../styles/ProjectDisplay.css'
+import usePageMeta from '../hooks/usePageMeta'
+import { projectMeta } from '../dataHelpers/PageMeta'
 
 function ProjectDisplay() {
   const { slug } = useParams()
 
   const project = ProjectList.find((item) => item.slug === slug)
   const legacyProject = /^\d+$/.test(slug) ? ProjectList[Number(slug)] : null
+  usePageMeta(project ? projectMeta(project) : null)
 
   if (legacyProject) {
     return <Navigate to={`/projects/${legacyProject.slug}`} replace />

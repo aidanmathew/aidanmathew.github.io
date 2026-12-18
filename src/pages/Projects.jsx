@@ -2,8 +2,11 @@ import React, { useState } from 'react'
 import '../styles/Projects.css'
 import { ProjectList } from '../dataHelpers/ProjectList'
 import ProjectCard from '../components/ProjectCard'
+import usePageMeta from '../hooks/usePageMeta'
+import { PAGES } from '../dataHelpers/PageMeta'
 
 function Projects() {
+  usePageMeta(PAGES['/projects'])
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('All')
   const categories = [

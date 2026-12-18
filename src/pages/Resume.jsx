@@ -1,7 +1,11 @@
 import React from 'react'
 import '../styles/Resume.css'
+import usePageMeta from '../hooks/usePageMeta'
+import { PAGES } from '../dataHelpers/PageMeta'
 
 function Resume() {
+  usePageMeta(PAGES['/resume'])
+
   return (
     <main className="resume-page">
       <article className="resume-sheet" aria-labelledby="resume-name">
